@@ -1,0 +1,2 @@
+# manifesto
+The Daemonic Manifesto
